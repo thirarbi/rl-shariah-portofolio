@@ -1,0 +1,65 @@
+{
+"markdown.styles": [
+    "./.vscode/markdown.css"
+    ],
+    "workbench.colorCustomizations": {
+    // The notification circle on the left bar (currently pink '11')
+    "activityBarBadge.background": "#e7e7e7",
+    "activityBarBadge.foreground": "#000000",
+
+    // The underline for the active tab
+    "tab.activeBorder": "#e7e7e7",
+
+    // The text links (like 'Generate Agent Instructions' at the bottom)
+    "textLink.foreground": "#e7e7e7",
+
+    // Loading bars and other highlights
+    "progressBar.background": "#e7e7e7",
+    "list.highlightForeground": "#e7e7e7",
+    // The background of the selected item in lists (Chat history, File Explorer)
+
+
+    // The underline for the 'CHAT' panel title (if it's in the bottom/side panel)
+    "panelTitle.activeBorder": "#e7e7e7",
+    // The main button background color
+    
+    // Separator between the left Sidebar and the Editor
+    "sideBar.border": "#1b1b1b",
+
+    // Separator between the Bottom Panel and the Editor
+    "panel.border": "#1b1b1b",
+
+
+    // Separator between split editors (if you have two files open side-by-side)
+    "editorGroup.border": "#1b1b1b",
+    // "markdown.styles": [
+    // ".vscode/markdown.css"
+    //     ]
+
+    
+
+    },
+    // Markdown preview settings
+    "markdown.preview.fontFamily": "Duo Mono, monospace",
+    //"markdown.preview.fontFamily": "JetBrains Mono, monospace",
+    "markdown.preview.fontSize": 16,
+    "markdown.preview.lineHeight": 1.5, // Adjust line height for readability
+    
+    // NOTEBOOK settings
+    "editor.fontFamily": "Fira Code, Source Code Pro, monospace",
+    "editor.fontSize": 14,
+    "notebook.markup.fontSize": 14,
+    "notebook.output.fontSize": 13,
+
+    "workbench.colorCustomizations": {
+        // This changes the background of `inline code`
+        "textPreformat.background": "#181818", 
+        
+        // This changes the color of the text inside the backticks
+        "textPreformat.foreground": "#db5a5a",
+        
+        // Optional: changes the color of the "backtick" characters themselves while editing
+        "editorMarkdown.codeFontColor": "#ffcc00"
+    }
+
+}

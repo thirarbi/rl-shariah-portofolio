@@ -1,0 +1,30 @@
+/* --- 1. SETTINGS FOR BIG CODE BLOCKS (Fenced) --- */
+pre {
+    /* This sets the background of the whole block */
+    background-color: #101010 !important; 
+    border-radius: 6px;
+    padding: 1em;
+}
+
+/* We must target 'pre code' to override the generic settings below */
+pre code {
+    /* Reset background so it doesn't turn yellow */
+    background-color: transparent !important; 
+    
+    /* FORCE the font to be Monospace */
+    font-family: 'Consolas', 'Courier New', monospace !important; 
+    font-size: 14px !important;
+    
+    /* Ensure text color is readable */
+    color: #d4d4d4 !important; 
+}
+
+/* --- 2. SETTINGS FOR INLINE CODE (Small words like `this`) --- */
+/* The :not(pre) part ensures we ONLY touch inline code, not blocks */
+:not(pre) > code {
+    background-color: #fff9c4 !important; /* Your Yellow Background */
+    color: #b71c1c !important; /* Example: Red text for contrast */
+    font-family: 'Consolas', 'Courier New', monospace !important;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
